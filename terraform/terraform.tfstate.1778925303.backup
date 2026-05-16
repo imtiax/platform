@@ -1,0 +1,40 @@
+{
+  "version": 4,
+  "terraform_version": "1.7.5",
+  "serial": 21,
+  "lineage": "5e2c26bf-c466-38b5-de01-253d8856a053",
+  "outputs": {
+    "aks_name": {
+      "value": "gac-platform-aks",
+      "type": "string"
+    },
+    "resource_group": {
+      "value": "gac-platform-rg",
+      "type": "string"
+    }
+  },
+  "resources": [
+    {
+      "mode": "managed",
+      "type": "azurerm_resource_group",
+      "name": "platform",
+      "provider": "provider[\"registry.terraform.io/hashicorp/azurerm\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "id": "/subscriptions/b4c5f626-e355-47da-835d-21d3e752669a/resourceGroups/gac-platform-rg",
+            "location": "eastus2",
+            "managed_by": "",
+            "name": "gac-platform-rg",
+            "tags": {},
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo1NDAwMDAwMDAwMDAwLCJkZWxldGUiOjU0MDAwMDAwMDAwMDAsInJlYWQiOjMwMDAwMDAwMDAwMCwidXBkYXRlIjo1NDAwMDAwMDAwMDAwfX0="
+        }
+      ]
+    }
+  ],
+  "check_results": null
+}

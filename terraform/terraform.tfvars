@@ -1,0 +1,5 @@
+subscription_id = "b4c5f626-e355-47da-835d-21d3e752669a"
+location        = "East US 2"
+resource_group  = "gac-platform-rg"
+cluster_name    = "gac-platform-aks"
+acr_name        = "gacplatformacr"
